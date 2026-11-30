@@ -16,7 +16,7 @@ AGHRI is a multimodal dataset for robot perception of humans in agricultural and
 
 ## Resources
 
-- [Original AGHRI dataset](https://doi.org/10.24385/lincoln.32982638) and [submitted manuscript/preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7360013)
+- [Original AGHRI dataset](https://doi.org/10.24385/lincoln.32982638) and [published AGHRI paper](https://doi.org/10.1016/j.compag.2026.112705)
 - [AGHRI-nuScenes-tools](https://github.com/Prabuddhi-05/AGHRI-nuScenes-tools) — AGHRI-to-nuScenes-style conversion and PKL generation
 - [Original BEVFusion](https://github.com/mit-han-lab/bevfusion) — upstream framework, installation guidance, and pretrained-model information
 
@@ -261,6 +261,19 @@ This adaptation is designed for:
 **AGHRI: A dataset for multimodal robot perception of humans in agricultural and off-road environments**
 
 - **Original dataset:** [University of Lincoln Research Repository](https://doi.org/10.24385/lincoln.32982638)
-- **Submitted manuscript / preprint:** [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7360013)
+- **Published journal paper:** [Computers and Electronics in Agriculture](https://doi.org/10.1016/j.compag.2026.112705)
 
-Please cite the original AGHRI dataset and associated manuscript where appropriate.
+Please cite the original AGHRI dataset and published paper where appropriate. Use the dataset DOI page for the current dataset version and its preferred citation.
+
+```bibtex
+@article{Wariyapperuma_2027,
+  title = {AGHRI: A dataset and benchmark for multimodal robot perception of humans in agricultural and off-road environments},
+  author = {Wariyapperuma, Prabuddhi and Huang, Zhuoling and Vu, Hai and Roque, Ernesto and Sanz, Michel and Kulathunga, Geesara and Soriano, Luis and Arevalo, Tito and Cielniak, Grzegorz and Hanheide, Marc and Bohné, Thomas and Guevara, Leonardo},
+  journal = {Computers and Electronics in Agriculture},
+  volume = {258},
+  pages = {112705},
+  year = {2027},
+  month = feb,
+  doi = {10.1016/j.compag.2026.112705}
+}
+```
